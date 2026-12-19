@@ -15,21 +15,21 @@ spec:
       ref: values
     - repoURL: https://blob.istio.io/istio-release/charts
       chart: base
-      targetRevision: 1.30.9
+      targetRevision: 1.32.2
       helm:
         releaseName: istio-base
         valueFiles:
           - $values/gitops/config/istio/values-base.yaml
     - repoURL: https://blob.istio.io/istio-release/charts
       chart: istiod
-      targetRevision: 1.30.9
+      targetRevision: 1.32.2
       helm:
         releaseName: istiod
         valueFiles:
           - $values/gitops/config/istio/values-istiod.yaml
     - repoURL: https://blob.istio.io/istio-release/charts
       chart: gateway
-      targetRevision: 1.30.9
+      targetRevision: 1.32.2
       helm:
         releaseName: istio-ingressgateway
         valueFiles:
