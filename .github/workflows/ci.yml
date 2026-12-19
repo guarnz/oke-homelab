@@ -81,7 +81,7 @@ jobs:
             -v "$PWD/pull-request:/target-branch" \
             -v "$PWD/output:/output" \
             -e TARGET_BRANCH -e BASE_BRANCH -e REPO -e TIMEOUT -e MAX_DIFF_LENGTH -e DIFF_IGNORE \
-            dagandersen/argocd-diff-preview:v0.2.18@sha256:8121606a333bc5de9a8d981222f7035f946e970079417ea48bc304d1e94ec332
+            dagandersen/argocd-diff-preview:v0.2.20@sha256:856e34d30b02509adabd24f05af1a12e7e66c561dbb0807f8346e9b3aea3b795
       - name: Upsert PR comment with the Argo CD diff
         uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9
         with:
