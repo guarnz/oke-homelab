@@ -1,6 +1,6 @@
 # Istio
 
-Service mesh and ingress gateway deployed via the [istio](https://istio-release.storage.googleapis.com/charts) Helm chart.
+Service mesh and ingress gateway deployed via the [istio](https://blob.istio.io/istio-release/charts) Helm chart.
 
 ## How It Works
 
